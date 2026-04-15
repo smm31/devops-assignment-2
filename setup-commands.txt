@@ -1,0 +1,14 @@
+# Java
+sudo apt install openjdk-17-jdk -y
+
+# Docker
+sudo apt install docker.io -y
+
+# Git
+sudo apt install git -y
+
+# Jenkins (Docker)
+docker run -d -p 8080:8080 jenkins/jenkins:lts
+
+# SonarQube
+./sonar.sh start
